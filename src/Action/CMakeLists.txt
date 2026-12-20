@@ -7,3 +7,5 @@ target_sources(Action
         FILES
             action.h
 )
+
+add_subdirectory(Factory)
