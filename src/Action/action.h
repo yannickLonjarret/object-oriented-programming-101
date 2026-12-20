@@ -3,10 +3,12 @@
 // Use Factory Method to generalize "Actions" behavior
 
 namespace Action {
-class GenericAction {
+
+enum class Type { GetCard, PlayCard, ClaimStone };
+class Action {
   public:
     virtual void Resolve(/*Arguments should be current player (or at least  player hand) collection of Stone, decks, everything as refs*/) const = 0;
-    virtual ~GenericAction() = default;
+    virtual ~Action() = default;
 };
 } // namespace Action
 #endif
